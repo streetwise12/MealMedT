@@ -1,0 +1,3 @@
+No Android Studio or local Android SDK is needed. GitHub Actions uses JDK 17, Gradle 8.9, Android Gradle Plugin 8.7.3, and Android SDK 35. The build output is app/build/outputs/apk/debug/app-debug.apk.
+
+To change the countdown for a local/cloud build, pass -PtimerMinutes=1 (or 2 or 30). The supplied workflow exposes that value as a manual Run workflow input. Push builds use 30 minutes.

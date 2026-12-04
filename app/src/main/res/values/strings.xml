@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">🍎</string>
+    <string name="start_accessibility">Start the timer</string>
+    <string name="stop_accessibility">Stop the alarm</string>
+    <string name="widget_description">Large picture button to start the medication timer</string>
+    <string name="notification_channel_description">Active alarm sound while the reminder is ringing</string>
+    <string name="notification_content"> </string>
+</resources>
